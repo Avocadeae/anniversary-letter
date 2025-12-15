@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #cce7ff, #ffd6ec);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  /* allow page to expand downward */
+  padding: 20px 0;
+}
+
+.card {
+  width: 90%;
+  max-width: 380px;
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  /* Remove fixed height if you had one */
+}
+
+#herName {
+  color: #ff8fbf;
+  font-size: 1.5rem;
+  opacity: 0;
+  animation: fadeSlide 2s ease forwards;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #6b8cff;
+}
+
+.message {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 90px;
+  height: 90px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin: 5px;
+}
+
+.plushies img {
+  width: 100px;
+  margin: 10px 5px;
+}
+
+.love-btn, .music-btn, .rose-btn, .sparkle-btn {
+  background: #ff9ecf;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  color: white;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.music-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.final-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #cce7ff, #ffd6ec);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.final-screen h1 {
+  color: #ff6fae;
+  font-size: 2.2rem;
+}
+
+.final-screen button {
+  margin-top: 20px;
+}
+
+.rose, .sparkle {
+  position: absolute;
+  font-size: 24px;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  from { transform: translateY(-50px); opacity: 1; }
+  to { transform: translateY(100vh); opacity: 0; }
+}
